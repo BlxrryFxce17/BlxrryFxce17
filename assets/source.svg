@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="30" viewBox="0 0 112 30">
+  <rect x=".5" y=".5" width="111" height="29" rx="7" fill="#182337" stroke="#7889ad"/>
+  <g transform="translate(10 7)" fill="none" stroke="#ecf1ff" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="m5.8 4.8-3.4 3.2 3.4 3.2m4.4-6.4 3.4 3.2-3.4 3.2" /></g>
+  <text x="33" y="19.4" fill="#ecf1ff" font-family="system-ui,sans-serif" font-size="12" font-weight="650">Source code</text>
+</svg>
