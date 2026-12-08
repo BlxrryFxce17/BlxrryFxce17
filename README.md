@@ -1,72 +1,80 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BlxrryFxce17/BlxrryFxce17/main/assets/profile-banner-ink.svg" />
-    <img src="assets/profile-banner-paper.svg" alt="AKASH V monogram with mint circuit linework" width="880" />
-  </picture>
-</p>
+<div align="center">
 
-<h1 align="center">Akash V</h1>
+# Akash V
 
-<p align="center"><strong>Full-stack developer · Applied AI</strong></p>
+### Full-Stack Developer · Applied AI
 
-<p align="center">I build web apps and test how machine learning can make them more useful.</p>
+I build web applications and explore how machine learning can make them more useful.
 
-<p align="center">
-  <a href="https://akash-portfolio-psi-five.vercel.app/"><img src="assets/portfolio-mint.svg" alt="View my portfolio" width="137" height="36" /></a>
-  <a href="https://akash-portfolio-psi-five.vercel.app/projects"><img src="assets/pill-projects.svg" alt="Browse all projects" width="139" height="36" /></a>
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=vercel&logoColor=white)](https://akash-portfolio-psi-five.vercel.app/)
+[![Projects](https://img.shields.io/badge/Projects-Browse-111111?style=for-the-badge&logo=github&logoColor=white)](https://akash-portfolio-psi-five.vercel.app/projects)
 
-## Featured projects
+</div>
 
-Four projects you can try. Each has a live demo and source code.
+---
 
-### AI Grammar Corrector · Applied NLP
+## Featured Projects
 
-I fine-tuned T5-Small with LoRA to suggest edits to short English text. The editor shows changes side by side and guards against changes to details like numbers and URLs. The repo includes a reproducible benchmark and documents where the model falls short.
+Four projects you can try today. Each includes a live demo and open-source code.
 
-**Python · PyTorch · Hugging Face · Streamlit**
+### AI Grammar Corrector
+**Applied NLP**
 
-<p>
-  <a href="https://ai-grammar-main.streamlit.app/"><img src="assets/pill-demo.svg" alt="Try the Grammar Corrector" width="113" height="36" /></a>
-  <a href="https://github.com/BlxrryFxce17/AI-Grammar-Corrector"><img src="assets/pill-source.svg" alt="Grammar Corrector source and benchmark" width="117" height="36" /></a>
-</p>
+Fine-tuned T5-Small with LoRA to suggest edits for short English text. The editor shows changes side by side and protects details like numbers and URLs. The repository includes a reproducible benchmark and documents the model's limitations.
 
-### Fabrica · Full-stack marketplace
+`Python` · `PyTorch` · `Hugging Face` · `Streamlit`
+
+[Live Demo](https://ai-grammar-main.streamlit.app/) · [Source & Benchmark](https://github.com/BlxrryFxce17/AI-Grammar-Corrector)
+
+---
+
+### Fabrica
+**Full-Stack Marketplace**
 
 A B2B textile marketplace prototype with buyer and supplier dashboards. A sourcing assistant lets buyers describe the fabric they need in plain language and search the catalog.
 
-**React · Express · PostgreSQL**
+`React` · `Express` · `PostgreSQL`
 
-<p>
-  <a href="https://fabrica-roan.vercel.app/"><img src="assets/pill-demo.svg" alt="Try Fabrica" width="113" height="36" /></a>
-  <a href="https://github.com/BlxrryFxce17/Fabrica"><img src="assets/pill-source.svg" alt="Fabrica source code" width="117" height="36" /></a>
-</p>
+[Live Demo](https://fabrica-roan.vercel.app/) · [Source Code](https://github.com/BlxrryFxce17/Fabrica)
 
-### FilmFolks · Full-stack web app
+---
+
+### FilmFolks
+**Full-Stack Web App**
 
 Browse movies and TV shows, save a private watchlist that syncs across devices, and join title discussions with comments and ratings.
 
-**React · Express · Firebase · TMDB**
+`React` · `Express` · `Firebase` · `TMDB`
 
-<p>
-  <a href="https://film-folks.vercel.app/"><img src="assets/pill-demo.svg" alt="Try FilmFolks" width="113" height="36" /></a>
-  <a href="https://github.com/BlxrryFxce17/FilmFolks"><img src="assets/pill-source.svg" alt="FilmFolks source code" width="117" height="36" /></a>
-</p>
+[Live Demo](https://film-folks.vercel.app/) · [Source Code](https://github.com/BlxrryFxce17/FilmFolks)
 
-### AI Job Finder · AI-assisted workflow
+---
+
+### AI Job Finder
+**AI-Assisted Workflow**
 
 A job-application tracker that uses selected projects to draft personalized outreach and keeps application follow-ups in their original Gmail threads.
 
-**React · Node.js · MongoDB · OpenAI API**
+`React` · `Node.js` · `MongoDB` · `OpenAI API`
 
-<p>
-  <a href="https://ai-job-finder-alpha.vercel.app/"><img src="assets/pill-demo.svg" alt="Open the AI Job Finder demo" width="113" height="36" /></a>
-  <a href="https://github.com/BlxrryFxce17/AI-Job-Finder"><img src="assets/pill-source.svg" alt="AI Job Finder source code" width="117" height="36" /></a>
-</p>
+[Live Demo](https://ai-job-finder-alpha.vercel.app/) · [Source Code](https://github.com/BlxrryFxce17/AI-Job-Finder)
 
-## Tools I use
+---
 
-**Web:** React, TypeScript, Node.js, Express, and REST APIs  
-**Data:** PostgreSQL, MySQL, MongoDB, and Firebase  
-**Applied AI:** Python, PyTorch, Hugging Face, and Streamlit
+## Tools I Use
 
+| Area | Technologies |
+|---|---|
+| **Web** | React · TypeScript · Node.js · Express · REST APIs |
+| **Data** | PostgreSQL · MySQL · MongoDB · Firebase |
+| **Applied AI** | Python · PyTorch · Hugging Face · Streamlit |
+
+---
+
+<div align="center">
+
+**Thanks for stopping by.**
+
+[Portfolio](https://akash-portfolio-psi-five.vercel.app/) · [All Projects](https://akash-portfolio-psi-five.vercel.app/projects)
+
+</div>
