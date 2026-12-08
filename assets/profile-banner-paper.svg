@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="132" viewBox="0 0 880 132" role="img" aria-label="Akash V’s AV monogram with circuit linework">
+  <defs>
+    <pattern id="points" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.05" fill="#A2BCB4"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="878" height="130" rx="13" fill="#F4F8F5" stroke="#B8CFCA"/>
+  <rect x="132" y="16" width="730" height="100" rx="8" fill="url(#points)" opacity=".68"/>
+  <rect x="30" y="25" width="82" height="82" rx="16" fill="#DBEEE5" stroke="#73A99C"/>
+  <path d="M46 81l12-30 12 30m-19-9h14m12-21 11 30 11-30" fill="none" stroke="#14564D" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M139 89h62l28-28h179l25 24h188l39-39h147 M139 65h46l24-24h252l60 60h249l36-37h47" fill="none" stroke="#C8DBD2" stroke-width="1.5"/>
+  <path d="M139 77h90l34-34h116l34 34h127l24-24h99l25 24h125" fill="none" stroke="#81A79F" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M229 77l34-34h116l34 34h127l24-24h99l25 24h125" fill="none" stroke="#16816F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#F4F8F5" stroke="#16816F" stroke-width="2.3"><circle cx="263" cy="43" r="5"/><circle cx="413" cy="77" r="5"/><circle cx="564" cy="53" r="5"/><circle cx="688" cy="77" r="5"/><circle cx="813" cy="77" r="6"/></g>
+  <circle cx="813" cy="77" r="2.2" fill="#16816F"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="113" height="36" viewBox="0 0 113 36">
+<title>Live demo</title>
+<style>.surface{fill:#D9F5E7;stroke:#5E8D77}.ink{color:#124B39}@media(prefers-color-scheme:dark){.surface{fill:#15392E;stroke:#5E9E85}.ink{color:#C3F5E0}}</style>
+<rect class="surface" x=".75" y=".75" width="111.5" height="34.5" rx="17.25" stroke-width="1.5"/>
+<g class="ink" transform="translate(12 10)" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h12m-4-4 4 4-4 4"/></g>
+<text class="ink" x="34" y="22.5" fill="currentColor" font-family="system-ui,Segoe UI,sans-serif" font-size="12" font-weight="650">Live demo</text>
+</svg>

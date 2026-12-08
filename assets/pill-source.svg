@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="117" height="36" viewBox="0 0 117 36">
+<title>Source code</title>
+<style>.surface{fill:#F8FAF8;stroke:#6D8277}.ink{color:#273C33}@media(prefers-color-scheme:dark){.surface{fill:#1D2B26;stroke:#8A9D93}.ink{color:#E4F1E9}}</style>
+<rect class="surface" x=".75" y=".75" width="115.5" height="34.5" rx="17.25" stroke-width="1.5"/>
+<g class="ink" transform="translate(12 10)" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m6 4-4 4 4 4m4-8 4 4-4 4"/></g>
+<text class="ink" x="34" y="22.5" fill="currentColor" font-family="system-ui,Segoe UI,sans-serif" font-size="12" font-weight="650">Source code</text>
+</svg>

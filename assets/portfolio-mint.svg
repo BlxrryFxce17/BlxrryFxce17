@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="137" height="36" viewBox="0 0 137 36">
+  <rect x=".75" y=".75" width="135.5" height="34.5" rx="7" fill="#9FEDCF" stroke="#277A67" stroke-width="1.5"/>
+  <text x="15" y="22.4" fill="#112D29" font-family="system-ui,sans-serif" font-size="13" font-weight="700">View portfolio</text>
+  <path d="M111.5 22.5l9-9m-7.5 0h7.5V21" fill="none" stroke="#112D29" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
